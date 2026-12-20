@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bronson, пример сайта для барбершопа</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Пример сайта с онлайн-записью и кабинетом мастера. Не официальный сайт барбершопа.">
+<meta name="theme-color" content="#0d0c0a">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Bronson, пример сайта">
+<meta property="og:description" content="Онлайн-запись и кабинет мастера для барбершопа.">
+<meta property="og:url" content="https://nariman67.github.io/bronson/">
+<meta property="og:image" content="https://nariman67.github.io/bronson/img/crest.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="preload" as="image" href="img/cut-scissors.jpg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.remove('no-js');</script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">К содержанию</a>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="brand" href="#" aria-label="Bronson — наверх">
+      <span class="brand__word">BRONSON</span>
+      <span class="brand__sub">Barbershop · Каспийск</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#uslugi">Цены</a>
+      <a href="#mastera">Мастера</a>
+      <a href="#mesto">Место</a>
+      <a href="#otzyvy">Отзывы</a>
+      <a href="#kontakty">Адрес</a>
+    </nav>
+    <a class="top__phone" href="tel:+79674029444">+7 967 402-94-44</a>
+    <button class="btn btn--gold btn--sm top__book" type="button" data-book>Записаться</button>
+    <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-label="Меню">
+  <a class="menu__link" href="#uslugi">Услуги и цены <small>01</small></a>
+  <a class="menu__link" href="#mastera">Мастера <small>02</small></a>
+  <a class="menu__link" href="#mesto">Место <small>03</small></a>
+  <a class="menu__link" href="#otzyvy">Отзывы <small>04</small></a>
+  <a class="menu__link" href="#kontakty">Как добраться <small>05</small></a>
+  <div class="menu__foot">
+    <button class="btn btn--gold" type="button" data-book>Записаться онлайн</button>
+    <a class="btn btn--line" href="tel:+79674029444">Позвонить · +7 967 402-94-44</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__panels" aria-hidden="true">
+      <div class="hpanel" data-hpanel>
+        <img class="is-on" src="img/crest.jpg" alt="" data-cap="Герб над ресепшеном">
+        <img data-src="img/reception.jpg" alt="" data-cap="Ресепшен">
+      </div>
+      <div class="hpanel" data-hpanel>
+        <img class="is-on" src="img/cut-scissors.jpg" alt="" data-cap="Стрижка ножницами">
+        <img data-src="img/fade.jpg" alt="" data-cap="Фейд">
+        <img data-src="img/at-work.jpg" alt="" data-cap="Борода и окантовка">
+      </div>
+      <div class="hpanel" data-hpanel>
+        <img class="is-on" src="img/hall.jpg" alt="" data-cap="Зал">
+        <img data-src="img/lounge.jpg" alt="" data-cap="Зона ожидания">
+      </div>
+    </div>
+    <div class="hero__shade"></div>
+    <div class="wrap hero__in">
+      <div class="hero__meta">
+        <p class="hero__live" aria-live="polite"><span class="dot" data-shop-dot></span><span data-shop-line>Открыто до 20:00</span><span data-hero-next></span></p>
+        <p class="hero__where">Каспийск<br>проспект Акулиничева, 8</p>
+      </div>
+      <div class="hero__foot">
+        <div class="hero__row">
+          <p class="hero__lead">Стрижём, правим бороды и&nbsp;бреем опасным лезвием. Шесть барберов уровня TOP, свой мастер маникюра. Каждый день с&nbsp;10 до&nbsp;20.</p>
+          <div class="hero__side">
+            <div class="hero__cta">
+              <button class="btn btn--gold" type="button" data-book>Записаться онлайн
+                <svg class="arr" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg>
+              </button>
+              <a class="btn btn--glass" href="#uslugi">Цены</a>
+            </div>
+            <a class="hero__rate" href="https://2gis.ru/kaspiysk/firm/70000001031463624/tab/reviews" target="_blank" rel="noopener"><b>5,0</b> в&nbsp;2ГИС, 503 оценки · «Хорошее место 2026» в&nbsp;Яндекс Картах</a>
+          </div>
+        </div>
+        <h1 class="hero__title" id="hero-title">Bronson</h1>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__row">
+      <span>Стрижка</span><span>Борода</span><span>Опасное лезвие</span><span>Камуфляж седины KEUNE</span><span>Окантовка</span><span>Black Mask</span><span>SPA London</span><span>Маникюр</span>
+      <span>Стрижка</span><span>Борода</span><span>Опасное лезвие</span><span>Камуфляж седины KEUNE</span><span>Окантовка</span><span>Black Mask</span><span>SPA London</span><span>Маникюр</span>
+    </div>
+  </div>
+
+  <section class="sec paper" id="uslugi" aria-labelledby="price-title">
+    <div class="wrap">
+      <header class="sec-head rv">
+        <p class="kicker sec-no">01 · Прейскурант</p>
+        <h2 id="price-title">Услуги и&nbsp;цены</h2>
+        <p class="lead">Отметьте нужные услуги, а&nbsp;мастера и&nbsp;время выберете следом. Оплата на&nbsp;месте: картой, наличными, переводом или по&nbsp;QR.</p>
+      </header>
+      <div class="price">
+        <aside class="price__aside rv">
+          <div class="pshow" data-pshow>
+            <img class="is-on" src="img/cut-scissors.jpg" alt="Стрижка ножницами" data-cat="hair" data-cap="Стрижка ножницами">
+            <img data-src="img/fade.jpg" alt="Фейд машинкой" data-cat="hair" data-cap="Фейд">
+            <img data-src="img/scissors-comb.jpg" alt="Ножницы и расчёска в работе" data-cat="hair" data-cap="Ножницы и расчёска">
+            <img data-src="img/beard.jpg" alt="Барбер подравнивает бороду ножницами" data-cat="beard" data-cap="Борода">
+            <img data-src="img/clipper-beard.jpg" alt="Контур бороды машинкой" data-cat="beard" data-cap="Контур бороды">
+            <img data-src="img/after-shave.jpg" alt="Гость в кресле после процедуры" data-cat="beard" data-cap="В кресле">
+            <img data-src="img/depot-oil.jpg" alt="Средство DEPOT на деревянной полке" data-cat="care" data-cap="Уход DEPOT">
+            <img data-src="img/depot-tonic.jpg" alt="Флакон DEPOT" data-cat="care" data-cap="Уход DEPOT">
+            <img data-src="img/masters/sayad.jpg" alt="Маникюр в Bronson" data-cat="nails" data-cap="Маникюр">
+          </div>
+          <div class="pshow__bar"><span data-pshow-cap>Стрижка ножницами</span><span class="pshow__n" data-pshow-n>01 / 09</span></div>
+          <div class="pshow__prog" aria-hidden="true"><i data-pshow-prog></i></div>
+          <p class="price__note">Все шесть барберов у&nbsp;нас уровня <b>TOP BARBER</b>, поэтому цена не&nbsp;зависит от&nbsp;того, к&nbsp;кому вы&nbsp;попадёте.</p>
+          <span class="price__stamp">Цены на ноябрь 2026</span>
+        </aside>
+        <div>
+          <div class="chips" role="group" aria-label="Фильтр по разделам" data-chips></div>
+          <div class="pgroups" data-price></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec team-sec" id="mastera" aria-labelledby="team-title">
+    <div class="team-sec__bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <header class="sec-head rv">
+        <p class="kicker sec-no">02 · Мастера</p>
+        <h2 id="team-title">Кто вас подстрижёт</h2>
+        <p class="lead">Статус обновляется сам: видно, кто сейчас в&nbsp;работе, кто свободен и&nbsp;когда ближайшее окно. Нажмите на&nbsp;время, чтобы сразу записаться.</p>
+      </header>
+      <div class="mgrid" data-team></div>
+    </div>
+  </section>
+
+  <section class="sec place" id="mesto" aria-labelledby="place-title">
+    <div class="wrap place__grid">
+      <div class="collage rv">
+        <figure class="arch collage__a">
+          <picture>
+            <source media="(max-width: 767px)" srcset="img/hall-s.jpg">
+            <img src="img/hall.jpg" width="960" height="1280" alt="Зал Bronson: кресла, деревянные столешницы и шестиугольные светильники" loading="lazy">
+          </picture>
+        </figure>
+        <figure class="arch collage__b"><img src="img/reception-s.jpg" width="540" height="720" alt="Стойка ресепшена с подсветкой" loading="lazy"></figure>
+        <figure class="arch collage__c"><img src="img/depot-tonic-s.jpg" width="480" height="720" alt="Флакон DEPOT на деревянной полке" loading="lazy"></figure>
+      </div>
+      <div class="place__text rv">
+        <p class="kicker sec-no">03 · Место</p>
+        <h2 id="place-title">Здесь не&nbsp;торопят</h2>
+        <p>Тёмный зал, дерево и&nbsp;мягкий свет шестиугольных ламп. Пока мастер заканчивает с&nbsp;предыдущим гостем, вам нальют кофе. Wi-Fi тоже есть. На&nbsp;полках DEPOT и&nbsp;Morgan’s, седину камуфлируют красителями KEUNE.</p>
+        <ul class="facts">
+          <li><svg viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M16 11h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/></svg><span><b>Кофе и Wi-Fi</b>Пока ждёте</span></li>
+          <li><svg viewBox="0 0 24 24"><path d="M6 21V11a6 6 0 0 1 12 0v10"/><path d="M3.5 21h17"/><path d="M12 5V2.5"/></svg><span><b>Молельная комната</b>Для намаза</span></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M7 21v-4a5 5 0 0 1 10 0v4"/></svg><span><b>Детские стрижки</b>И подростковые</span></li>
+          <li><svg viewBox="0 0 24 24"><circle cx="8" cy="7.5" r="1.6"/><circle cx="16" cy="7.5" r="1.6"/><circle cx="4.8" cy="12" r="1.5"/><circle cx="19.2" cy="12" r="1.5"/><path d="M12 12c-2.8 0-5 3.2-5 5.2 0 1.5 1.2 2.3 2.6 2.3 1 0 1.6-.5 2.4-.5s1.4.5 2.4.5c1.4 0 2.6-.8 2.6-2.3 0-2-2.2-5.2-5-5.2z"/></svg><span><b>Можно с&nbsp;питомцем</b>Не оставляйте в машине</span></li>
+          <li><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="1.5"/><path d="M3 10h18M7 15h4"/></svg><span><b>Карта, наличные</b>Перевод и QR</span></li>
+          <li><svg viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11.5"/><path d="M2.5 9h19M12 9v11.5M12 9c-1.5-3.5-6-4.5-6-1.8C6 9 12 9 12 9zm0 0c1.5-3.5 6-4.5 6-1.8C18 9 12 9 12 9z"/></svg><span><b>Сертификаты</b>Подарочные</span></li>
+          <li><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M9.5 17V7h3.5a3 3 0 0 1 0 6H9.5"/></svg><span><b>Парковка</b>Есть места рядом</span></li>
+          <li><svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14" rx="2"/><path d="M5 12h14M8.5 17.5V20M15.5 17.5V20"/><circle cx="8.5" cy="14.8" r=".6"/><circle cx="15.5" cy="14.8" r=".6"/></svg><span><b>Остановка «Кольцевая»</b>Минута пешком</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap shots">
+      <p class="kicker shots__k">Внутри · фото зала</p>
+      <div class="slider slider--shots" data-slider>
+        <div class="slider__track" tabindex="0" aria-label="Фотографии барбершопа">
+          <figure class="shot"><img src="img/lounge-s.jpg" width="480" height="720" alt="Зона ожидания с кожаным диваном" loading="lazy"><figcaption><span>01</span>Зона ожидания</figcaption></figure>
+          <figure class="shot"><img src="img/mirrors-bw-s.jpg" width="480" height="720" alt="Ряд рабочих мест с зеркалами" loading="lazy"><figcaption><span>02</span>Рабочие места</figcaption></figure>
+          <figure class="shot"><img src="img/fade-s.jpg" width="420" height="720" alt="Барбер делает фейд машинкой" loading="lazy"><figcaption><span>03</span>Фейд</figcaption></figure>
+          <figure class="shot"><img src="img/workplace-s.jpg" width="480" height="720" alt="Инструменты на рабочем столе барбера" loading="lazy"><figcaption><span>04</span>Инструмент</figcaption></figure>
+          <figure class="shot"><img src="img/after-shave-s.jpg" width="540" height="720" alt="Гость в кресле" loading="lazy"><figcaption><span>05</span>В кресле</figcaption></figure>
+          <figure class="shot"><img src="img/depot-duo-s.jpg" width="480" height="720" alt="Средства DEPOT на деревянной полке" loading="lazy"><figcaption><span>06</span>Уход DEPOT</figcaption></figure>
+          <figure class="shot"><img src="img/shelf-s.jpg" width="480" height="720" alt="Витрина с мылом Morgan’s" loading="lazy"><figcaption><span>07</span>Витрина</figcaption></figure>
+          <figure class="shot"><img src="img/facade-s.jpg" width="480" height="720" alt="Фасад барбершопа на проспекте Акулиничева" loading="lazy"><figcaption><span>08</span>Вход с проспекта</figcaption></figure>
+        </div>
+        <button class="slider__btn slider__btn--prev" type="button" aria-label="Предыдущие фото"><svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M18 5H2M6 1 2 5l4 4"/></svg></button>
+        <button class="slider__btn slider__btn--next" type="button" aria-label="Следующие фото"><svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+      </div>
+      <div class="slider__meta" aria-hidden="true"><span data-slider-count>01 / 08</span><span class="slider__bar"><i></i></span></div>
+    </div>
+  </section>
+
+  <section class="sec reviews" id="otzyvy" aria-labelledby="rev-title">
+    <div class="reviews__bg" aria-hidden="true"></div>
+    <div class="wrap">
+      <header class="sec-head rv">
+        <p class="kicker sec-no">04 · Отзывы</p>
+        <h2 id="rev-title">Говорят гости</h2>
+        <div class="score">
+          <a href="https://2gis.ru/kaspiysk/firm/70000001031463624/tab/reviews" target="_blank" rel="noopener"><b>5,0</b><span>2ГИС · 503 оценки</span></a>
+          <a href="https://yandex.ru/maps/org/bronson/53131071226/reviews/" target="_blank" rel="noopener"><b>5,0</b><span>Яндекс · 231 оценка</span></a>
+        </div>
+      </header>
+      <div class="slider slider--rev" data-slider>
+        <div class="slider__track" data-reviews tabindex="0" aria-label="Отзывы гостей из 2ГИС"></div>
+        <button class="slider__btn slider__btn--prev" type="button" aria-label="Предыдущие отзывы"><svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M18 5H2M6 1 2 5l4 4"/></svg></button>
+        <button class="slider__btn slider__btn--next" type="button" aria-label="Следующие отзывы"><svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+      </div>
+      <div class="slider__meta"><span data-slider-count aria-hidden="true">01 / 08</span><span class="slider__bar" aria-hidden="true"><i></i></span><a class="slider__src" href="https://2gis.ru/kaspiysk/firm/70000001031463624/tab/reviews" target="_blank" rel="noopener">Все отзывы в 2ГИС</a></div>
+    </div>
+  </section>
+
+  <section class="sec where" id="kontakty" aria-labelledby="where-title">
+    <div class="wrap">
+      <header class="sec-head rv">
+        <p class="kicker sec-no">05 · Как добраться</p>
+        <h2 id="where-title">Акулиничева,&nbsp;8</h2>
+        <p class="lead">Центр Каспийска, первый этаж. Ищите вывеску BRONSON со&nbsp;львом.</p>
+      </header>
+      <div class="where__grid rv">
+        <div class="map">
+          <div class="map__canvas" data-map role="region" aria-label="Карта: Bronson на проспекте Акулиничева, 8"></div>
+          <img class="map__fallback" src="https://static-maps.yandex.ru/1.x/?ll=47.62654,42.902127&amp;z=16&amp;l=map&amp;size=650,450&amp;lang=ru_RU&amp;pt=47.62654,42.902127,pm2orm" width="650" height="450" alt="Карта: Bronson на проспекте Акулиничева, 8" loading="lazy" data-map-fallback>
+          <div class="map__zoom" data-map-zoom hidden>
+            <button type="button" data-z="1" aria-label="Приблизить"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 1v10M1 6h10"/></svg></button>
+            <button type="button" data-z="-1" aria-label="Отдалить"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 6h10"/></svg></button>
+          </div>
+          <div class="map__open">
+            <a class="btn btn--glass btn--sm" href="https://2gis.ru/kaspiysk/directions/points/%7C47.62654%2C42.902127%3B70000001031463624" target="_blank" rel="noopener">Маршрут в 2ГИС</a>
+            <a class="btn btn--glass btn--sm" href="https://yandex.ru/maps/?rtext=~42.902127%2C47.62654&amp;rtt=auto" target="_blank" rel="noopener">Маршрут в Яндексе</a>
+          </div>
+        </div>
+        <div class="info">
+          <p class="info__addr">проспект Акулиничева,&nbsp;8</p>
+          <p class="info__sub">Каспийск, Центральный микрорайон, первый этаж</p>
+          <dl>
+            <div><dt>Часы</dt><dd>Каждый день с 10:00 до 20:00<br><span class="mono info__now" data-shop-line>Открыто до 20:00</span></dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+79674029444">+7 967 402-94-44</a></dd></div>
+            <div><dt>Написать</dt><dd class="info__links"><a href="https://wa.me/79674029444" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/+79674029444" target="_blank" rel="noopener">Telegram</a></dd></div>
+            <div><dt>Остановка</dt><dd>«Кольцевая», в&nbsp;минуте ходьбы</dd></div>
+            <div><dt>Оплата</dt><dd>Карта, наличные, перевод, QR</dd></div>
+          </dl>
+          <div class="info__btns">
+            <button class="btn btn--gold" type="button" data-book>Записаться</button>
+            <a class="btn btn--line" href="tel:+79674029444">Позвонить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="final-title">
+    <div class="final__bg" aria-hidden="true">
+      <img src="img/hall.jpg" alt="" loading="lazy">
+    </div>
+    <div class="wrap final__in rv">
+      <p class="kicker">Онлайн-запись</p>
+      <h2 id="final-title">Займите удобное время заранее</h2>
+      <p>Запись занимает минуту, и&nbsp;мастер сразу видит её у&nbsp;себя. Если планы поменяются, перенесёте одним сообщением.</p>
+      <div class="final__cta">
+        <button class="btn btn--gold" type="button" data-book>Записаться онлайн
+          <svg class="arr" viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 5h16M12 1l4 4-4 4"/></svg>
+        </button>
+        <span class="final__next" data-final-next></span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__word" aria-hidden="true">Bronson</div>
+    <div class="foot__grid">
+      <div><h3>Адрес</h3><p>Каспийск,<br>проспект Акулиничева, 8,<br>первый этаж</p></div>
+      <div><h3>Часы</h3><p>Каждый день<br>10:00 — 20:00</p></div>
+      <div><h3>Связь</h3><ul><li><a href="tel:+79674029444">+7 967 402-94-44</a></li><li><a href="https://wa.me/79674029444" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://t.me/+79674029444" target="_blank" rel="noopener">Telegram</a></li></ul></div>
+      <div><h3>Мы в сети</h3><ul><li><a href="https://2gis.ru/kaspiysk/firm/70000001031463624" target="_blank" rel="noopener">2ГИС</a></li><li><a href="https://yandex.ru/maps/org/bronson/53131071226/" target="_blank" rel="noopener">Яндекс Карты</a></li><li><a href="https://t.me/barbershopgaev" target="_blank" rel="noopener">Telegram-канал</a></li></ul></div>
+    </div>
+    <div class="foot__base">
+      <p class="foot__demo">Пример сайта, не официальный сайт барбершопа. Фото, цены и отзывы взяты из открытых источников. Свободное время и статусы мастеров условные, запись никуда не уходит. Записаться по-настоящему: <a href="tel:+79674029444" style="text-decoration:underline">+7 967 402-94-44</a>.</p>
+      <span><a href="privacy.html">Политика конфиденциальности</a> · <a href="master/index.html">Вход для мастеров</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" type="button" aria-label="Наверх" data-totop>
+  <svg viewBox="0 0 10 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 18V2M1 6l4-4 4 4"/></svg>
+</button>
+
+<div class="dock" data-dock>
+  <a class="dock__icon" href="tel:+79674029444" aria-label="Позвонить"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+  <button class="btn btn--gold" type="button" data-dock-btn>Записаться онлайн</button>
+</div>
+
+<div class="bk" id="booking" role="dialog" aria-modal="true" aria-labelledby="bk-title" aria-hidden="true">
+  <div class="bk__shade" data-bk-close></div>
+  <div class="bk__panel">
+    <div class="bk__head">
+      <div class="bk__bar">
+        <button class="bk__icon" type="button" data-bk-back aria-label="Назад" hidden><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button>
+        <h2 class="bk__title" id="bk-title">Запись</h2>
+        <button class="bk__icon" type="button" data-bk-close aria-label="Закрыть"><svg viewBox="0 0 16 16"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+      </div>
+      <ol class="steps" data-steps>
+        <li>Услуги</li><li>Мастер</li><li>Время</li><li>Контакты</li>
+      </ol>
+    </div>
+    <div class="bk__body" data-bk-body></div>
+    <div class="bk__foot" data-bk-foot>
+      <div class="bk__sum"><b data-bk-total>0 ₽</b><span data-bk-sub>Выберите услугу</span></div>
+      <button class="btn btn--gold" type="button" data-bk-next disabled>Дальше</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
